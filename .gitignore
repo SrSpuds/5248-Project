@@ -1,0 +1,14 @@
+# IBM Quantum credentials: never commit
+setup.txt
+qiskit-ibm.json
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Output of `rsa_lock unlock --extract`
+unlocked/
