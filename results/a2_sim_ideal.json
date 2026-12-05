@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-05T21:30:34+00:00",
+  "kind": "simulator-ideal",
+  "backend": "AerSimulator (ideal)",
+  "job_id": null,
+  "N": 15,
+  "a": 2,
+  "m": 8,
+  "shots": 1024,
+  "expected_peaks": [
+    0,
+    64,
+    128,
+    192
+  ],
+  "counts": {
+    "10000000": 278,
+    "11000000": 258,
+    "00000000": 252,
+    "01000000": 236
+  },
+  "transpiled_depth": 26,
+  "two_qubit_gates": null,
+  "seed": 5248
+}

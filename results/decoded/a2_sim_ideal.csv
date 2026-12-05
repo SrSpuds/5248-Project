@@ -1,0 +1,5 @@
+y,shots,phase,phase_decimal,candidate_r,valid,factors,note,ext_r,ext_factors
+128,278,1/2,0.500000,2,False,,a^2 = 4 != 1 (mod 15),4,3 x 5
+192,258,3/4,0.750000,4,True,3 x 5,,,
+0,252,0,0.000000,1,False,,phase 0: no information,,
+64,236,1/4,0.250000,4,True,3 x 5,,,

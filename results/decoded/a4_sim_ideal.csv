@@ -1,0 +1,3 @@
+y,shots,phase,phase_decimal,candidate_r,valid,factors,note,ext_r,ext_factors
+0,543,0,0.000000,1,False,,phase 0: no information,,
+128,481,1/2,0.500000,2,True,3 x 5,,,

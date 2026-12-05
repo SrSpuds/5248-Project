@@ -1,0 +1,7 @@
+run,kind,backend,job_id,N,a,shots,success_shots,success_rate,success_rate_with_ext,factors_found
+a2_sim_ideal,simulator-ideal,AerSimulator (ideal),,15,2,1024,494,0.4824,0.7539,3 x 5
+a2_sim_noisy_ibm_marrakesh,simulator-noisy,AerSimulator noise model of ibm_marrakesh,,15,2,1024,331,0.3232,0.5352,3 x 5
+a2_hw_ibm_marrakesh_dca867sa,hardware,ibm_marrakesh,dca867saia7s73eqv7o0,15,2,1024,189,0.1846,0.3486,3 x 5
+a4_sim_ideal,simulator-ideal,AerSimulator (ideal),,15,4,1024,481,0.4697,0.4697,3 x 5
+a4_sim_noisy_ibm_marrakesh,simulator-noisy,AerSimulator noise model of ibm_marrakesh,,15,4,1024,354,0.3457,0.6289,3 x 5
+a4_hw_ibm_marrakesh_dca869i4,hardware,ibm_marrakesh,dca869i47qes73bkm900,15,4,1024,276,0.2695,0.7051,3 x 5
